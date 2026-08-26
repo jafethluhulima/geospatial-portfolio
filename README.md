@@ -1,3 +1,3 @@
-# Jafeth Luhulima - Geospatial Portfolio
+# Geospatial Portfolio
 
-##This is the portfolio website of Jafeth Luhulima
+This is the portfolio website of Jafeth Luhulima
